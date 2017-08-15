@@ -1,1 +1,0 @@
-Welcome to the open_source_markerless_augmented_reality wiki!
