@@ -700,8 +700,8 @@ Just execute "ARProject".
 ## 5. FUTURE WORKS
 
 These 2 important tasks are in progress and they will be submitted with MarkerlessAR_V3 soon:
-- **IN PROGRESS:** Working on Performance Issues to Get Realtime Tracking
-Dimension Reduction is the process of reducing the number of random variables under consideration, via obtaining a set of principal variables.
+- **IN PROGRESS:** Working on Performance Issues to Get Realtime Tracking by using Dimension Reduction which is the process of reducing the number of random variables under consideration, via obtaining a set of principal variables.
+
 - **TO DO:** Multiple Object Detection And Tracking
 
 <a name="citation"/>
